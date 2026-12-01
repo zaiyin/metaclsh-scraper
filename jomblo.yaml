@@ -1,16 +1,4 @@
 proxies:
-- name: 🇸🇬 vless-SG-16219840
-  type: vless
-  server: bug.xcp
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-  network: ws
-  tls: true
-  udp: true
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: cffq.pages.dev
 - name: 🇸🇬 vless-SG-9406
   type: vless
   server: bug.xcp
@@ -35,3 +23,15 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇸🇬 vless-SG-1534
+  type: vless
+  server: bug.xcp
+  port: 2053
+  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  network: ws
+  tls: true
+  udp: true
+  ws-opts:
+    path: /?ed=2560fp=chrome
+    headers:
+      Host: cffq.pages.dev
