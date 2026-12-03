@@ -35,15 +35,35 @@ proxies:
     path: /
     headers:
       Host: v4-77j.pages.dev
-- name: 🇸🇬 vless-SG-1534
+- name: 🇸🇬 trojan-SG-3262
+  type: trojan
+  server: bug.xcp
+  port: 2096
+  password: '123456'
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 321dfbc6.uir-9i6.pages.dev
+- name: 🇸🇬 trojan-SG-3251
+  type: trojan
+  server: bug.xcp
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: jiangjc.pages.dev
+- name: 🇸🇬 vless-SG-2912
   type: vless
   server: bug.xcp
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
   network: ws
   tls: true
   udp: true
   ws-opts:
-    path: /?ed=2560fp=chrome
+    path: /fp=chrome
     headers:
-      Host: cffq.pages.dev
+      Host: edge.yzkvm.top
