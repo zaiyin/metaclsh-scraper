@@ -22,6 +22,20 @@ proxies:
   network: tcp
   tls: true
   sni: free.server.darknetlk.com
+- name: 🇸🇬DP vless-SG-16242951
+  interface-name: eth1
+  type: vless
+  server: cdn.plumstatic.com
+  port: 443
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  udp: true
+  network: ws
+  tls: true
+  sni: cdn.plumstatic.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: cdn.plumstatic.com
 - name: 🇸🇬DP ss-SG-16159819
   interface-name: phy0-sta0
   type: ss
@@ -30,7 +44,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.106.74
   port: 19999
-- name: 🇸🇬DP ss-SG-16159641
+- name: 🏳DP ss-
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -46,6 +60,16 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.107.47
   port: 19999
+- name: 🇸🇬DP vless-SG-16042269
+  interface-name: eth1
+  type: vless
+  server: 5.34.177.164
+  port: 443
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  udp: true
+  network: tcp
+  tls: false
+  sni: gateway.icloud.com
 - name: 🇸🇬DP vless-SG-16005100
   interface-name: eth1
   type: vless
@@ -67,34 +91,20 @@ proxies:
   tls: false
   udp: true
   network: tcp
-- name: 🇸🇬DP vless-SG-9406
+- name: 🇸🇬DP vless-SG-9203
   interface-name: eth1
   type: vless
-  server: 104.26.13.31
+  server: www.gov.se
   port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
   udp: true
   network: ws
   tls: false
-  sni: ip.sb
+  sni: www.gov.se
   ws-opts:
     path: /
     headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🏳DP vless-
-  interface-name: eth1
-  type: vless
-  server: 789156.xyz
-  port: 443
-  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
-  udp: true
-  network: ws
-  tls: true
-  sni: 789156.xyz
-  ws-opts:
-    path: /fp=chromefp=chrome
-    headers:
-      Host: 789156.xyz
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🇸🇬DP vless-SG-7724
   interface-name: eth1
   type: vless
@@ -109,6 +119,19 @@ proxies:
     path: /118.151.222.66=17317fp=chrome
     headers:
       Host: kozel.cc.cd
+- name: 🇸🇬DP vless-SG-6519
+  interface-name: eth1
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  network: ws
+  tls: false
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
 - name: 🇸🇬DP vless-SG-4567
   interface-name: eth1
   type: vless
@@ -180,6 +203,28 @@ proxies:
     path: /fp=chrome
     headers:
       Host: v4-77j.pages.dev
+- name: 🇸🇬DP vless-SG-2062
+  interface-name: eth1
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  udp: true
+  network: ws
+  tls: false
+  sni: ip.sb
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🏳DP trojan-
+  interface-name: phy0-sta0
+  type: trojan
+  server: 104.18.35.86
+  port: 2096
+  password: '123456'
+  udp: true
+  sni: 321dfbc6.uir-9i6.pages.dev
 - name: 🏳DP trojan-
   interface-name: phy0-sta0
   type: trojan
@@ -188,14 +233,20 @@ proxies:
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
   sni: jiangjc.pages.dev
-- name: 🇸🇬DP trojan-SG-1814
-  interface-name: phy0-sta0
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+- name: 🇸🇬DP vless-SG-1814
+  interface-name: eth1
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
   udp: true
-  sni: jiangjc.pages.dev
+  network: ws
+  tls: false
+  sni: www.gov.se
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🇲🇾DP trojan-MY-15491061
   interface-name: phy0-sta0
   type: trojan
