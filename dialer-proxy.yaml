@@ -44,7 +44,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.106.74
   port: 19999
-- name: 🏳DP ss-
+- name: 🇸🇬DP ss-SG-16159641
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -101,6 +101,20 @@ proxies:
   tls: false
   udp: true
   network: tcp
+- name: 🇸🇬DP vless-SG-9406
+  interface-name: eth1
+  type: vless
+  server: 162.159.152.4
+  port: 443
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  udp: true
+  network: ws
+  tls: true
+  sni: rAyAn-007.mAxImA.DpDnS.OrG
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
 - name: 🇸🇬DP vless-SG-9203
   interface-name: eth1
   type: vless
@@ -183,36 +197,6 @@ proxies:
     path: /Telegram-XV2ry2?ed=2048
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🇸🇬DP trojan-SG-3262
-  interface-name: phy0-sta0
-  type: trojan
-  server: 104.18.35.86
-  port: 2096
-  password: '123456'
-  udp: true
-  sni: 321dfbc6.uir-9i6.pages.dev
-- name: 🇸🇬DP trojan-SG-3251
-  interface-name: phy0-sta0
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  sni: jiangjc.pages.dev
-- name: 🇸🇬DP vless-SG-2912
-  interface-name: eth1
-  type: vless
-  server: 172.67.74.177
-  port: 2083
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  udp: true
-  network: ws
-  tls: true
-  sni: edge.yzkvm.top
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: edge.yzkvm.top
 - name: 🏳DP vless-
   interface-name: eth1
   type: vless
@@ -271,6 +255,14 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇲🇾DP trojan-MY-16250406
+  interface-name: phy0-sta0
+  type: trojan
+  server: 85.237.207.141
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: 44-ml-2.ccc4vortex.top
 - name: 🇲🇾DP trojan-MY-15491061
   interface-name: phy0-sta0
   type: trojan
