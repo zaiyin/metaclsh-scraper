@@ -1,27 +1,4 @@
 proxies:
-- name: 🇸🇬DP vmess-SG-16243949
-  interface-name: eth1
-  type: vmess
-  server: 8.222.172.146
-  port: 54327
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  alterId: 0
-  cipher: auto
-  tls: false
-  udp: true
-  network: ws
-  ws-opts:
-    path: /pages
-- name: 🏳DP vless-
-  interface-name: eth1
-  type: vless
-  server: 172.104.55.246
-  port: 443
-  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
-  udp: true
-  network: tcp
-  tls: true
-  sni: free.server.darknetlk.com
 - name: 🇸🇬DP vless-SG-16242951
   interface-name: eth1
   type: vless
@@ -52,7 +29,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.107.74
   port: 19999
-- name: 🏳DP ss-
+- name: 🇸🇬DP ss-SG-16158716
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -80,16 +57,6 @@ proxies:
   network: tcp
   tls: false
   sni: gateway.icloud.com
-- name: 🇸🇬DP vless-SG-16005100
-  interface-name: eth1
-  type: vless
-  server: 147.93.173.45
-  port: 10444
-  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
-  udp: true
-  network: tcp
-  tls: false
-  sni: video.yandex.ru
 - name: 🇸🇬DP vmess-SG-7297225
   interface-name: eth1
   type: vmess
@@ -115,6 +82,20 @@ proxies:
     path: /fp=chrome
     headers:
       Host: rAyAn-007.mAxImA.DpDnS.OrG
+- name: 🇸🇬DP vless-SG-9271
+  interface-name: eth1
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  udp: true
+  network: ws
+  tls: false
+  sni: www.gov.se
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🇸🇬DP vless-SG-9203
   interface-name: eth1
   type: vless
@@ -129,6 +110,20 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇸🇬DP vless-SG-8430
+  interface-name: eth1
+  type: vless
+  server: 162.159.152.4
+  port: 443
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  udp: true
+  network: ws
+  tls: true
+  sni: rAyAn-007.mAxImA.DpDnS.OrG
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
 - name: 🇸🇬DP vless-SG-7456
   interface-name: eth1
   type: vless
@@ -156,21 +151,21 @@ proxies:
     path: /Telegram-XV2ry2?ed=2048
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🇸🇬DP vless-SG-4567
+- name: 🇸🇬DP vless-SG-2864
   interface-name: eth1
   type: vless
-  server: www.gov.se
+  server: 104.26.13.31
   port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
   udp: true
   network: ws
   tls: false
-  sni: www.gov.se
+  sni: ip.sb
   ws-opts:
     path: /
     headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇸🇬DP vless-SG-3645
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🏳DP vless-
   interface-name: eth1
   type: vless
   server: 104.18.109.147
@@ -183,20 +178,6 @@ proxies:
     path: /Telegram-XV2ry2?ed=2048
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🏳DP vless-
-  interface-name: eth1
-  type: vless
-  server: www.visa.com
-  port: 2083
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  network: ws
-  tls: true
-  sni: v4-77j.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: v4-77j.pages.dev
 - name: 🇸🇬DP vless-SG-2062
   interface-name: eth1
   type: vless
@@ -219,6 +200,19 @@ proxies:
   password: '123456'
   udp: true
   sni: 321dfbc6.uir-9i6.pages.dev
+- name: 🇸🇬DP vless-SG-1827
+  interface-name: eth1
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  network: ws
+  tls: false
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
 - name: 🇸🇬DP vless-SG-1814
   interface-name: eth1
   type: vless
