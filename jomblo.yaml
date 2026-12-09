@@ -1,4 +1,16 @@
 proxies:
+- name: 🇸🇬 vless-SG-16252281
+  type: vless
+  server: bug.xcp
+  port: 2083
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  network: ws
+  tls: true
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 1-5l3.pages.dev
 - name: 🇸🇬 vless-SG-16242951
   type: vless
   server: bug.xcp
@@ -11,18 +23,6 @@ proxies:
     path: /ws
     headers:
       Host: cdn.plumstatic.com
-- name: 🇸🇬 vless-SG-9406
-  type: vless
-  server: bug.xcp
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  network: ws
-  tls: true
-  udp: true
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
 - name: 🇸🇬 vless-SG-9271
   type: vless
   server: bug.xcp
@@ -47,6 +47,18 @@ proxies:
     path: /fp=chrome
     headers:
       Host: rAyAn-007.mAxImA.DpDnS.OrG
+- name: 🇸🇬 vless-SG-7724
+  type: vless
+  server: bug.xcp
+  port: 443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  network: ws
+  tls: true
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-i1pg99.pages.dev
 - name: 🇸🇬 trojan-SG-7531
   type: trojan
   server: bug.xcp

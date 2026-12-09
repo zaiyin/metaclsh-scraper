@@ -1,4 +1,18 @@
 proxies:
+- name: 🇸🇬DP vless-SG-16252281
+  interface-name: eth1
+  type: vless
+  server: 172.64.229.177
+  port: 2083
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  udp: true
+  network: ws
+  tls: true
+  sni: 1-5l3.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: 1-5l3.pages.dev
 - name: 🇸🇬DP vless-SG-16242951
   interface-name: eth1
   type: vless
@@ -57,20 +71,19 @@ proxies:
   network: tcp
   tls: false
   sni: gateway.icloud.com
-- name: 🇸🇬DP vless-SG-9406
+- name: 🇸🇬DP vless-SG-165929
   interface-name: eth1
   type: vless
-  server: 162.159.152.4
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
   udp: true
   network: ws
-  tls: true
-  sni: rAyAn-007.mAxImA.DpDnS.OrG
+  tls: false
   ws-opts:
-    path: /fp=chrome
+    path: /Telegram-XV2ry2?ed=2048
     headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
 - name: 🇸🇬DP vless-SG-9271
   interface-name: eth1
   type: vless
@@ -99,6 +112,20 @@ proxies:
     path: /fp=chrome
     headers:
       Host: rAyAn-007.mAxImA.DpDnS.OrG
+- name: 🇸🇬DP vless-SG-7724
+  interface-name: eth1
+  type: vless
+  server: 104.19.202.211
+  port: 443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  udp: true
+  network: ws
+  tls: true
+  sni: senflarelink-node-i1pg99.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-i1pg99.pages.dev
 - name: 🇸🇬DP trojan-SG-7531
   interface-name: phy0-sta0
   type: trojan
@@ -107,6 +134,20 @@ proxies:
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
   sni: jiangjc.pages.dev
+- name: 🏳DP vless-
+  interface-name: eth1
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  udp: true
+  network: ws
+  tls: false
+  sni: www.gov.se
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🏳DP vless-
   interface-name: eth1
   type: vless
