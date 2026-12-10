@@ -27,7 +27,7 @@ proxies:
     path: /redirect.html/proxyip=ProxyIP.US.CMLiussss.net
     headers:
       Host: jghj-4yv.pages.dev
-- name: 🇸🇬DP ss-SG-16159819
+- name: 🏳DP ss-
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -43,7 +43,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.107.74
   port: 19999
-- name: 🇸🇬DP ss-SG-16158716
+- name: 🏳DP ss-
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -74,34 +74,6 @@ proxies:
     path: /Telegram-XV2ry2?ed=2048
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🇸🇬DP vless-SG-9271
-  interface-name: eth1
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  udp: true
-  network: ws
-  tls: false
-  sni: www.gov.se
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇸🇬DP vless-SG-8430
-  interface-name: eth1
-  type: vless
-  server: 162.159.152.4
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  udp: true
-  network: ws
-  tls: true
-  sni: rAyAn-007.mAxImA.DpDnS.OrG
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
 - name: 🇸🇬DP vless-SG-7861
   interface-name: eth1
   type: vless
@@ -152,20 +124,20 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🏳DP vless-
+- name: 🇸🇬DP vless-SG-5033
   interface-name: eth1
   type: vless
-  server: 104.16.244.34
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  server: 172.64.150.18
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   udp: true
   network: ws
   tls: true
-  sni: cffq.pages.dev
+  sni: powered-by-surena.configfarsi695fce27aa549.workers.dev
   ws-opts:
-    path: /?ed=2560fp=chrome
+    path: /?edfp=chrome
     headers:
-      Host: cffq.pages.dev
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
 - name: 🇸🇬DP vless-SG-3263
   interface-name: eth1
   type: vless
@@ -188,47 +160,34 @@ proxies:
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
   sni: jiangjc.pages.dev
-- name: 🇸🇬DP vless-SG-2864
+- name: 🇸🇬DP vless-SG-2775
   interface-name: eth1
   type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  udp: true
-  network: ws
-  tls: false
-  sni: ip.sb
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇸🇬DP vless-SG-2742
-  interface-name: eth1
-  type: vless
-  server: 104.16.244.34
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  server: 104.26.14.111
+  port: 2096
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
   udp: true
   network: ws
   tls: true
-  sni: cffq.pages.dev
+  sni: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
   ws-opts:
-    path: /?ed=2560fp=chrome
+    path: /novels/torrent/teacher/pasargadcofp=firefox
     headers:
-      Host: cffq.pages.dev
-- name: 🇸🇬DP vless-SG-1827
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+- name: 🇸🇬DP vless-SG-1814
   interface-name: eth1
   type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
   udp: true
   network: ws
   tls: false
+  sni: www.gov.se
   ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
+    path: /
     headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🇲🇾DP trojan-MY-15491061
   interface-name: phy0-sta0
   type: trojan

@@ -23,30 +23,6 @@ proxies:
     path: /redirect.html/proxyip=ProxyIP.US.CMLiussss.net
     headers:
       Host: jghj-4yv.pages.dev
-- name: 🇸🇬 vless-SG-9271
-  type: vless
-  server: bug.xcp
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  network: ws
-  tls: false
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇸🇬 vless-SG-8430
-  type: vless
-  server: bug.xcp
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  network: ws
-  tls: true
-  udp: true
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
 - name: 🇸🇬 vless-SG-7861
   type: vless
   server: bug.xcp
@@ -81,6 +57,18 @@ proxies:
     path: /
     headers:
       Host: jiangjc.pages.dev
+- name: 🇸🇬 vless-SG-5033
+  type: vless
+  server: bug.xcp
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  network: ws
+  tls: true
+  udp: true
+  ws-opts:
+    path: /?edfp=chrome
+    headers:
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
 - name: 🇸🇬 vless-SG-3263
   type: vless
   server: bug.xcp
@@ -103,27 +91,27 @@ proxies:
     path: /
     headers:
       Host: jiangjc.pages.dev
-- name: 🇸🇬 vless-SG-2864
+- name: 🇸🇬 vless-SG-2775
+  type: vless
+  server: bug.xcp
+  port: 2096
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  network: ws
+  tls: true
+  udp: true
+  ws-opts:
+    path: /novels/torrent/teacher/pasargadcofp=firefox
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+- name: 🇸🇬 vless-SG-1814
   type: vless
   server: bug.xcp
   port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
   network: ws
   tls: false
   udp: true
   ws-opts:
     path: /
     headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇸🇬 vless-SG-2742
-  type: vless
-  server: bug.xcp
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-  network: ws
-  tls: true
-  udp: true
-  ws-opts:
-    path: /?ed=2560fp=chrome
-    headers:
-      Host: cffq.pages.dev
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
