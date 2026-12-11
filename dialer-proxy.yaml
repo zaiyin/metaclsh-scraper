@@ -27,7 +27,7 @@ proxies:
     path: /redirect.html/proxyip=ProxyIP.US.CMLiussss.net
     headers:
       Host: jghj-4yv.pages.dev
-- name: 🏳DP ss-
+- name: 🇸🇬DP ss-SG-16159819
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -43,7 +43,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.107.74
   port: 19999
-- name: 🏳DP ss-
+- name: 🇸🇬DP ss-SG-16158716
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -102,7 +102,7 @@ proxies:
     path: /
     headers:
       Host: senflarelink-node-i1pg99.pages.dev
-- name: 🇸🇬DP trojan-SG-7531
+- name: 🏳DP trojan-
   interface-name: phy0-sta0
   type: trojan
   server: www.wto.org
@@ -160,6 +160,20 @@ proxies:
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
   sni: jiangjc.pages.dev
+- name: 🇸🇬DP vless-SG-2864
+  interface-name: eth1
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  udp: true
+  network: ws
+  tls: false
+  sni: ip.sb
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
 - name: 🇸🇬DP vless-SG-2775
   interface-name: eth1
   type: vless
@@ -174,21 +188,15 @@ proxies:
     path: /novels/torrent/teacher/pasargadcofp=firefox
     headers:
       Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-- name: 🇸🇬DP vless-SG-1814
-  interface-name: eth1
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+- name: 🇸🇬DP trojan-SG-1814
+  interface-name: phy0-sta0
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
-  network: ws
-  tls: false
-  sni: www.gov.se
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇲🇾DP trojan-MY-15491061
+  sni: jiangjc.pages.dev
+- name: 🏳DP trojan-
   interface-name: phy0-sta0
   type: trojan
   server: 47.250.84.25
