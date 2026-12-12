@@ -1,28 +1,4 @@
 proxies:
-- name: 🇸🇬 vless-SG-16219840
-  type: vless
-  server: bug.xcp
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  network: ws
-  tls: true
-  udp: true
-  ws-opts:
-    path: /redirect.html/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
-- name: 🇸🇬 vless-SG-7861
-  type: vless
-  server: bug.xcp
-  port: 2083
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  network: ws
-  tls: true
-  udp: true
-  ws-opts:
-    path: /season/game/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
 - name: 🇸🇬 vless-SG-5033
   type: vless
   server: bug.xcp
@@ -35,18 +11,6 @@ proxies:
     path: /?edfp=chrome
     headers:
       Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-- name: 🇸🇬 vless-SG-3263
-  type: vless
-  server: bug.xcp
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  network: ws
-  tls: true
-  udp: true
-  ws-opts:
-    path: /novels/stars/star/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
 - name: 🇸🇬 trojan-SG-3262
   type: trojan
   server: bug.xcp

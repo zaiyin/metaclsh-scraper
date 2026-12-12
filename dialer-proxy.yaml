@@ -1,4 +1,12 @@
 proxies:
+- name: 🇮🇩DP trojan-ID-16254661
+  interface-name: phy0-sta0
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27315
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  udp: true
+  sni: www.biliimg.com
 - name: 🇸🇬DP vmess-SG-16243949
   interface-name: eth1
   type: vmess
@@ -12,20 +20,6 @@ proxies:
   network: ws
   ws-opts:
     path: /pages
-- name: 🇸🇬DP vless-SG-16219840
-  interface-name: eth1
-  type: vless
-  server: 172.67.76.35
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  network: ws
-  tls: true
-  sni: jghj-4yv.pages.dev
-  ws-opts:
-    path: /redirect.html/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
 - name: 🇸🇬DP ss-SG-16159819
   interface-name: phy0-sta0
   type: ss
@@ -42,7 +36,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.107.74
   port: 19999
-- name: 🏳DP ss-
+- name: 🇸🇬DP ss-SG-16158716
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -61,20 +55,6 @@ proxies:
   tls: false
   udp: true
   network: tcp
-- name: 🇸🇬DP vless-SG-7861
-  interface-name: eth1
-  type: vless
-  server: 162.159.158.225
-  port: 2083
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  network: ws
-  tls: true
-  sni: jghj-4yv.pages.dev
-  ws-opts:
-    path: /season/game/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
 - name: 🏳DP trojan-
   interface-name: phy0-sta0
   type: trojan
@@ -97,20 +77,6 @@ proxies:
     path: /?edfp=chrome
     headers:
       Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-- name: 🇸🇬DP vless-SG-3263
-  interface-name: eth1
-  type: vless
-  server: 104.18.41.157
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  network: ws
-  tls: true
-  sni: jghj-4yv.pages.dev
-  ws-opts:
-    path: /novels/stars/star/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
 - name: 🇸🇬DP trojan-SG-3262
   interface-name: phy0-sta0
   type: trojan
@@ -155,6 +121,14 @@ proxies:
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
   sni: jiangjc.pages.dev
+- name: 🇲🇾DP trojan-MY-16254665
+  interface-name: phy0-sta0
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27312
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  udp: true
+  sni: www.biliimg.com
 - name: 🇲🇾DP trojan-MY-15491061
   interface-name: phy0-sta0
   type: trojan
