@@ -7,6 +7,16 @@ proxies:
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   udp: true
   sni: www.biliimg.com
+- name: 🇸🇬DP vless-SG-16255128
+  interface-name: eth1
+  type: vless
+  server: 66.90.116.135
+  port: 443
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  udp: true
+  network: tcp
+  tls: false
+  sni: www.apple.com
 - name: 🇸🇬DP vmess-SG-16243949
   interface-name: eth1
   type: vmess
@@ -55,28 +65,74 @@ proxies:
   tls: false
   udp: true
   network: tcp
-- name: 🏳DP trojan-
-  interface-name: phy0-sta0
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  sni: jiangjc.pages.dev
-- name: 🇸🇬DP vless-SG-5033
+- name: 🇸🇬DP vless-SG-9271
   interface-name: eth1
   type: vless
-  server: 172.64.150.18
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
   udp: true
   network: ws
-  tls: true
-  sni: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  tls: false
+  sni: www.gov.se
   ws-opts:
-    path: /?edfp=chrome
+    path: /
     headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇸🇬DP vless-SG-7531
+  interface-name: eth1
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  udp: true
+  network: ws
+  tls: false
+  sni: www.gov.se
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇸🇬DP vless-SG-7429
+  interface-name: eth1
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  network: ws
+  tls: false
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🇸🇬DP vless-SG-5222
+  interface-name: eth1
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  network: ws
+  tls: false
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🇸🇬DP vless-SG-3510
+  interface-name: eth1
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  udp: true
+  network: ws
+  tls: false
+  sni: ip.sb
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
 - name: 🇸🇬DP trojan-SG-3262
   interface-name: phy0-sta0
   type: trojan
@@ -99,21 +155,15 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇸🇬DP vless-SG-2775
-  interface-name: eth1
-  type: vless
-  server: 104.26.14.111
-  port: 2096
-  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-  udp: true
-  network: ws
-  tls: true
-  sni: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-  ws-opts:
-    path: /novels/torrent/teacher/pasargadcofp=firefox
-    headers:
-      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
 - name: 🇸🇬DP trojan-SG-1814
+  interface-name: phy0-sta0
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  sni: jiangjc.pages.dev
+- name: 🇸🇬DP trojan-SG-1531
   interface-name: phy0-sta0
   type: trojan
   server: www.wto.org
