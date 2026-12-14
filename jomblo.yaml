@@ -23,6 +23,30 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇸🇬 vless-SG-7456
+  type: vless
+  server: bug.xcp
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  network: ws
+  tls: false
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇸🇬 vless-SG-5033
+  type: vless
+  server: bug.xcp
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  network: ws
+  tls: false
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🇸🇬 vless-SG-3510
   type: vless
   server: bug.xcp
@@ -45,18 +69,16 @@ proxies:
     path: /
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
-- name: 🇸🇬 vless-SG-2864
-  type: vless
+- name: 🇸🇬 trojan-SG-1822
+  type: trojan
   server: bug.xcp
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  network: ws
-  tls: false
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
   ws-opts:
     path: /
     headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+      Host: jiangjc.pages.dev
 - name: 🇸🇬 trojan-SG-1814
   type: trojan
   server: bug.xcp

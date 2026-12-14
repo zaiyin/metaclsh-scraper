@@ -7,6 +7,14 @@ proxies:
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   udp: true
   sni: www.biliimg.com
+- name: 🇸🇬DP trojan-SG-16255784
+  interface-name: phy0-sta0
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27200
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  udp: true
+  sni: www.biliimg.com
 - name: 🇸🇬DP vless-SG-16255128
   interface-name: eth1
   type: vless
@@ -79,7 +87,34 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇸🇬DP vless-SG-8023
+  interface-name: eth1
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  network: ws
+  tls: false
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
 - name: 🇸🇬DP vless-SG-7531
+  interface-name: eth1
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  udp: true
+  network: ws
+  tls: false
+  sni: www.gov.se
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇸🇬DP vless-SG-7456
   interface-name: eth1
   type: vless
   server: www.gov.se
@@ -119,6 +154,20 @@ proxies:
     path: /Telegram-XV2ry2?ed=2048
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🇸🇬DP vless-SG-5033
+  interface-name: eth1
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  udp: true
+  network: ws
+  tls: false
+  sni: www.gov.se
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🇸🇬DP vless-SG-3510
   interface-name: eth1
   type: vless
@@ -141,20 +190,14 @@ proxies:
   password: '123456'
   udp: true
   sni: 321dfbc6.uir-9i6.pages.dev
-- name: 🇸🇬DP vless-SG-2864
-  interface-name: eth1
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+- name: 🇸🇬DP trojan-SG-1822
+  interface-name: phy0-sta0
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
-  network: ws
-  tls: false
-  sni: ip.sb
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+  sni: jiangjc.pages.dev
 - name: 🇸🇬DP trojan-SG-1814
   interface-name: phy0-sta0
   type: trojan
@@ -186,3 +229,14 @@ proxies:
   port: 443
   password: 5931134d1cde66bf83a54acdfebe7ab2
   udp: true
+- name: 🇲🇾DP vmess-MY-14164165
+  interface-name: eth1
+  type: vmess
+  server: 47.250.135.244
+  port: 10000
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  alterId: 0
+  cipher: auto
+  tls: false
+  udp: true
+  network: tcp
