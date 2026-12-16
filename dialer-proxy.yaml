@@ -1,5 +1,5 @@
 proxies:
-- name: 🏳DP trojan-
+- name: 🇮🇩DP trojan-ID-16256305
   interface-name: phy0-sta0
   type: trojan
   server: op.bcv1.com
@@ -7,14 +7,28 @@ proxies:
   password: da2ba9e8-dccd-44a5-ac80-dacbe128609c
   udp: true
   sni: www.biliimg.com
-- name: 🇮🇩DP trojan-ID-16254661
-  interface-name: phy0-sta0
-  type: trojan
-  server: f01.fzvip1.com
-  port: 27315
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+- name: 🇸🇬DP vmess-SG-16256962
+  interface-name: eth1
+  type: vmess
+  server: 178.83.114.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
   udp: true
-  sni: www.biliimg.com
+  network: tcp
+- name: 🏳DP vmess-
+  interface-name: eth1
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
 - name: 🇸🇬DP vless-SG-16256163
   interface-name: eth1
   type: vless
@@ -77,19 +91,6 @@ proxies:
   network: tcp
   tls: false
   sni: www.apple.com
-- name: 🇸🇬DP vmess-SG-16243949
-  interface-name: eth1
-  type: vmess
-  server: 8.222.172.146
-  port: 54327
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  alterId: 0
-  cipher: auto
-  tls: false
-  udp: true
-  network: ws
-  ws-opts:
-    path: /pages
 - name: 🇸🇬DP vless-SG-16219840
   interface-name: eth1
   type: vless
@@ -104,7 +105,7 @@ proxies:
     path: /?ed=2560fp=chrome
     headers:
       Host: cffq.pages.dev
-- name: 🏳DP ss-
+- name: 🇸🇬DP ss-SG-16159819
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -200,20 +201,14 @@ proxies:
     path: /
     headers:
       Host: senflarelink-node-p6rbgp.pages.dev
-- name: 🇸🇬DP vless-SG-7531
-  interface-name: eth1
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+- name: 🇸🇬DP trojan-SG-7531
+  interface-name: phy0-sta0
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
-  network: ws
-  tls: false
-  sni: www.gov.se
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+  sni: jiangjc.pages.dev
 - name: 🇸🇬DP vless-SG-7456
   interface-name: eth1
   type: vless
@@ -228,32 +223,6 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇸🇬DP vless-SG-7429
-  interface-name: eth1
-  type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  udp: true
-  network: ws
-  tls: false
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🇸🇬DP vless-SG-5222
-  interface-name: eth1
-  type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  udp: true
-  network: ws
-  tls: false
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
 - name: 🇸🇬DP vless-SG-5033
   interface-name: eth1
   type: vless
@@ -271,17 +240,17 @@ proxies:
 - name: 🇸🇬DP vless-SG-4567
   interface-name: eth1
   type: vless
-  server: 104.16.254.199
-  port: 443
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
   udp: true
   network: ws
-  tls: true
-  sni: senflarelink-node-08gxpi.pages.dev
+  tls: false
+  sni: www.gov.se
   ws-opts:
     path: /
     headers:
-      Host: senflarelink-node-08gxpi.pages.dev
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🇸🇬DP vless-SG-3715
   interface-name: eth1
   type: vless
@@ -296,7 +265,7 @@ proxies:
     path: /
     headers:
       Host: senflarelink-node-8cgpqq.pages.dev
-- name: 🇸🇬DP vless-SG-3510
+- name: 🏳DP vless-
   interface-name: eth1
   type: vless
   server: 104.26.13.31
@@ -310,14 +279,20 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇲🇾DP trojan-MY-16254665
-  interface-name: phy0-sta0
-  type: trojan
-  server: f01.fzvip1.com
-  port: 27312
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+- name: 🇸🇬DP vless-SG-2194
+  interface-name: eth1
+  type: vless
+  server: store.ubi.com
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   udp: true
-  sni: www.biliimg.com
+  network: ws
+  tls: true
+  sni: senflarelink-node-pdq82z.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-pdq82z.pages.dev
 - name: 🇲🇾DP trojan-MY-15491061
   interface-name: phy0-sta0
   type: trojan
