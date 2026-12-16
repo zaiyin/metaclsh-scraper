@@ -7,7 +7,7 @@ proxies:
   password: da2ba9e8-dccd-44a5-ac80-dacbe128609c
   udp: true
   sni: www.biliimg.com
-- name: 🇸🇬DP vmess-SG-16256962
+- name: 🏳DP vmess-
   interface-name: eth1
   type: vmess
   server: 178.83.114.96
@@ -18,7 +18,7 @@ proxies:
   tls: true
   udp: true
   network: tcp
-- name: 🏳DP vmess-
+- name: 🇸🇬DP vmess-SG-16256958
   interface-name: eth1
   type: vmess
   server: 178.83.114.62
@@ -293,6 +293,14 @@ proxies:
     path: /
     headers:
       Host: senflarelink-node-pdq82z.pages.dev
+- name: 🇲🇾DP ss-MY-16257363
+  interface-name: phy0-sta0
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 152.233.3.33
+  port: 19999
 - name: 🇲🇾DP trojan-MY-15491061
   interface-name: phy0-sta0
   type: trojan
