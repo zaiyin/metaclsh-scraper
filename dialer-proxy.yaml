@@ -29,26 +29,6 @@ proxies:
   tls: true
   udp: true
   network: tcp
-- name: 🇸🇬DP vless-SG-16256163
-  interface-name: eth1
-  type: vless
-  server: 163.128.99.186
-  port: 443
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-  udp: true
-  network: tcp
-  tls: false
-  sni: www.apple.com
-- name: 🇸🇬DP vless-SG-16256160
-  interface-name: eth1
-  type: vless
-  server: 163.128.98.245
-  port: 443
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-  udp: true
-  network: tcp
-  tls: false
-  sni: www.apple.com
 - name: 🇸🇬DP vless-SG-16256155
   interface-name: eth1
   type: vless
@@ -73,16 +53,6 @@ proxies:
     path: /cdnws
     headers:
       Host: orc.a56.me
-- name: 🇸🇬DP vless-SG-16255128
-  interface-name: eth1
-  type: vless
-  server: 66.90.116.135
-  port: 443
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-  udp: true
-  network: tcp
-  tls: false
-  sni: www.apple.com
 - name: 🇸🇬DP vless-SG-16219840
   interface-name: eth1
   type: vless
@@ -121,16 +91,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.107.47
   port: 19999
-- name: 🇸🇬DP vless-SG-16042269
-  interface-name: eth1
-  type: vless
-  server: 5.34.177.164
-  port: 443
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-  udp: true
-  network: tcp
-  tls: false
-  sni: gateway.icloud.com
 - name: 🇳🇱DP vless-NL
   interface-name: eth1
   type: vless
@@ -152,20 +112,6 @@ proxies:
   tls: false
   udp: true
   network: tcp
-- name: 🇸🇬DP vless-SG-9271
-  interface-name: eth1
-  type: vless
-  server: cf.090227.xyz
-  port: 443
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  udp: true
-  network: ws
-  tls: true
-  sni: senflarelink-node-uhc0gl.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-uhc0gl.pages.dev
 - name: 🏳DP vless-
   interface-name: eth1
   type: vless
@@ -271,20 +217,6 @@ proxies:
     path: /novels/torrent/teacher/pasargadcofp=firefox
     headers:
       Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-- name: 🇸🇬DP vless-SG-2194
-  interface-name: eth1
-  type: vless
-  server: store.ubi.com
-  port: 443
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  udp: true
-  network: ws
-  tls: true
-  sni: senflarelink-node-pdq82z.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-pdq82z.pages.dev
 - name: 🇸🇬DP vless-SG-2090
   interface-name: eth1
   type: vless
@@ -299,6 +231,14 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🇸🇬DP trojan-SG-1822
+  interface-name: phy0-sta0
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  sni: jiangjc.pages.dev
 - name: 🇲🇾DP ss-MY-16257363
   interface-name: phy0-sta0
   type: ss
