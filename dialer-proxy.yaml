@@ -105,7 +105,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.106.74
   port: 19999
-- name: 🏳DP ss-
+- name: 🇸🇬DP ss-SG-16159641
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -188,20 +188,6 @@ proxies:
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
   sni: jiangjc.pages.dev
-- name: 🇸🇬DP vless-SG-5033
-  interface-name: eth1
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  udp: true
-  network: ws
-  tls: false
-  sni: www.gov.se
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🇸🇬DP vless-SG-4567
   interface-name: eth1
   type: vless
@@ -271,6 +257,20 @@ proxies:
     path: /Telegram-XV2ry2?ed=2048
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🇸🇬DP vless-SG-2540
+  interface-name: eth1
+  type: vless
+  server: 104.26.14.111
+  port: 2096
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  udp: true
+  network: ws
+  tls: true
+  sni: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  ws-opts:
+    path: /novels/torrent/teacher/pasargadcofp=firefox
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
 - name: 🇸🇬DP vless-SG-2194
   interface-name: eth1
   type: vless

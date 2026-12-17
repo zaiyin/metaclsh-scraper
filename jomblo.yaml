@@ -1,1 +1,83 @@
-proxies: []
+proxies:
+- name: 🇸🇬 vless-SG-16256104
+  type: vless
+  server: bug.xcp
+  port: 443
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  network: ws
+  tls: true
+  udp: true
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
+- name: 🇸🇬 vless-SG-16219840
+  type: vless
+  server: bug.xcp
+  port: 2053
+  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  network: ws
+  tls: true
+  udp: true
+  ws-opts:
+    path: /?ed=2560fp=chrome
+    headers:
+      Host: cffq.pages.dev
+- name: 🇸🇬 trojan-SG-7531
+  type: trojan
+  server: bug.xcp
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: jiangjc.pages.dev
+- name: 🇸🇬 vless-SG-4567
+  type: vless
+  server: bug.xcp
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  network: ws
+  tls: false
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇸🇬 vless-SG-2864
+  type: vless
+  server: bug.xcp
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  network: ws
+  tls: false
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🇸🇬 vless-SG-2540
+  type: vless
+  server: bug.xcp
+  port: 2096
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  network: ws
+  tls: true
+  udp: true
+  ws-opts:
+    path: /novels/torrent/teacher/pasargadcofp=firefox
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+- name: 🇸🇬 vless-SG-2090
+  type: vless
+  server: bug.xcp
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  network: ws
+  tls: false
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
