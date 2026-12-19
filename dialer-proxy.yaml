@@ -1,5 +1,5 @@
 proxies:
-- name: 🇸🇬DP ss-SG-16260010
+- name: 🏳DP ss-
   interface-name: phy0-sta0
   type: ss
   udp: true
