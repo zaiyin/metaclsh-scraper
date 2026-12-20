@@ -7,17 +7,19 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 158.173.142.9
   port: 19999
-- name: 🇸🇬DP vmess-SG-16260002
+- name: 🇸🇬DP vmess-SG-16243949
   interface-name: eth1
   type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 8.222.172.146
+  port: 54327
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
   alterId: 0
   cipher: auto
-  tls: true
+  tls: false
   udp: true
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /pages
 - name: 🇸🇬DP ss-SG-16159819
   interface-name: phy0-sta0
   type: ss
@@ -26,7 +28,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.106.74
   port: 19999
-- name: 🇸🇬DP ss-SG-16159641
+- name: 🏳DP ss-
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -42,6 +44,14 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.107.47
   port: 19999
+- name: 🏳DP trojan-
+  interface-name: phy0-sta0
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  sni: jiangjc.pages.dev
 - name: 🏳DP vless-
   interface-name: eth1
   type: vless
@@ -69,20 +79,6 @@ proxies:
     path: /Telegram-XV2ry2?ed=2048
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🇸🇬DP vless-SG-2540
-  interface-name: eth1
-  type: vless
-  server: 104.26.14.111
-  port: 2096
-  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-  udp: true
-  network: ws
-  tls: true
-  sni: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-  ws-opts:
-    path: /novels/torrent/teacher/pasargadcofp=firefox
-    headers:
-      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
 - name: 🇸🇬DP trojan-SG-2137
   interface-name: phy0-sta0
   type: trojan
@@ -119,14 +115,6 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇸🇬DP trojan-SG-1822
-  interface-name: phy0-sta0
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  sni: jiangjc.pages.dev
 - name: 🇸🇬DP trojan-SG-1814
   interface-name: phy0-sta0
   type: trojan
