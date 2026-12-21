@@ -1,5 +1,16 @@
 proxies:
-- name: 🏳DP ss-
+- name: 🇸🇬DP vmess-SG-16265077
+  interface-name: eth1
+  type: vmess
+  server: 151.247.107.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+- name: 🇸🇬DP ss-SG-16260010
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -7,14 +18,17 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 158.173.142.9
   port: 19999
-- name: 🇸🇬DP ss-SG-16260002
-  interface-name: phy0-sta0
-  type: ss
+- name: 🇸🇬DP vmess-SG-16260002
+  interface-name: eth1
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  server: 158.173.142.209
-  port: 19999
+  network: tcp
 - name: 🇸🇬DP vmess-SG-16243949
   interface-name: eth1
   type: vmess
@@ -28,7 +42,7 @@ proxies:
   network: ws
   ws-opts:
     path: /pages
-- name: 🇸🇬DP ss-SG-16159819
+- name: 🏳DP ss-
   interface-name: phy0-sta0
   type: ss
   udp: true
