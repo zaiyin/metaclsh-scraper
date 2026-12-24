@@ -105,19 +105,14 @@ proxies:
   network: tcp
   tls: false
   sni: www.apple.com
-- name: 🇸🇬DP vmess-SG-16243949
-  interface-name: eth1
-  type: vmess
-  server: 8.222.172.146
-  port: 54327
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  alterId: 0
-  cipher: auto
-  tls: false
+- name: 🇸🇬DP trojan-SG-16219840
+  interface-name: phy0-sta0
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
-  network: ws
-  ws-opts:
-    path: /pages
+  sni: jiangjc.pages.dev
 - name: 🇸🇬DP ss-SG-16159819
   interface-name: phy0-sta0
   type: ss
@@ -152,16 +147,6 @@ proxies:
   network: tcp
   tls: false
   sni: gateway.icloud.com
-- name: 🇳🇱DP vless-NL
-  interface-name: eth1
-  type: vless
-  server: 13.141.51.162
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  network: tcp
-  tls: false
-  sni: 55661dt.nl9.hopnode.icu
 - name: 🇸🇬DP vmess-SG-7297225
   interface-name: eth1
   type: vmess
@@ -207,6 +192,20 @@ proxies:
     path: /Telegram-XV2ry2?ed=2048
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🇸🇬DP vless-SG-4567
+  interface-name: eth1
+  type: vless
+  server: 104.21.70.21
+  port: 8080
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  udp: true
+  network: ws
+  tls: false
+  sni: xstack.mahanfixe.workers.dev
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
 - name: 🏳DP vless-
   interface-name: eth1
   type: vless
@@ -234,14 +233,6 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇸🇬DP trojan-SG-2194
-  interface-name: phy0-sta0
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  sni: jiangjc.pages.dev
 - name: 🇸🇬DP trojan-SG-2137
   interface-name: phy0-sta0
   type: trojan
