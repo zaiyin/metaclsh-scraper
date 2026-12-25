@@ -1,4 +1,16 @@
 proxies:
+- name: 🇸🇬 vless-SG-16269993
+  type: vless
+  server: bug.xcp
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  tls: true
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇸🇬 vless-SG-16269982
   type: vless
   server: bug.xcp
@@ -12,6 +24,18 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - name: 🇸🇬 vless-SG-16269978
+  type: vless
+  server: bug.xcp
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  tls: true
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇸🇬 vless-SG-16269968
   type: vless
   server: bug.xcp
   port: 443
@@ -48,18 +72,6 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - name: 🇸🇬 vless-SG-16269960
-  type: vless
-  server: bug.xcp
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  network: ws
-  tls: true
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇸🇬 vless-SG-16269946
   type: vless
   server: bug.xcp
   port: 443
@@ -115,3 +127,27 @@ proxies:
     path: /Telegram🇨🇳 @WangCai2fp=chrome
     headers:
       Host: vp60.cc.cd
+- name: 🇸🇬 vless-SG-3510
+  type: vless
+  server: bug.xcp
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  network: ws
+  tls: false
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🇸🇬 vless-SG-2864
+  type: vless
+  server: bug.xcp
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  network: ws
+  tls: false
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
