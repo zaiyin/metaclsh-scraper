@@ -11,18 +11,6 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🇸🇬 vless-SG-16269982
-  type: vless
-  server: bug.xcp
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  network: ws
-  tls: true
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 - name: 🇸🇬 vless-SG-16269978
   type: vless
   server: bug.xcp

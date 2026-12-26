@@ -229,7 +229,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.107.74
   port: 19999
-- name: 🇸🇬DP ss-SG-16158716
+- name: 🏳DP ss-
   interface-name: phy0-sta0
   type: ss
   udp: true
