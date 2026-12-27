@@ -13,17 +13,30 @@ proxies:
 - name: 🇮🇩DP vless-ID-16269998
   interface-name: eth1
   type: vless
-  server: quasarzone.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: 168.110.215.172
+  port: 8443
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
   udp: true
   network: ws
-  tls: true
-  sni: xx.jimobenpao.com
+  tls: false
   ws-opts:
     path: /
     headers:
-      Host: xx.jimobenpao.com
+      Host: 168.110.215.172
+- name: 🇸🇬DP vless-SG-16271989
+  interface-name: eth1
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  udp: true
+  network: ws
+  tls: false
+  sni: ip.sb
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
 - name: 🇸🇬DP vless-SG-16271368
   interface-name: eth1
   type: vless
@@ -45,14 +58,17 @@ proxies:
   tls: true
   udp: true
   network: tcp
-- name: 🇸🇬DP ss-SG-16270303
-  interface-name: phy0-sta0
-  type: ss
+- name: 🇸🇬DP vmess-SG-16270303
+  interface-name: eth1
+  type: vmess
+  server: 91.124.168.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  server: 91.124.168.9
-  port: 19999
+  network: tcp
 - name: 🇸🇬DP vless-SG-16269993
   interface-name: eth1
   type: vless
@@ -112,17 +128,16 @@ proxies:
 - name: 🇸🇬DP vless-SG-16269965
   interface-name: eth1
   type: vless
-  server: 104.18.37.154
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: 217.142.185.237
+  port: 2053
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
   udp: true
   network: ws
-  tls: true
-  sni: xx.jimobenpao.com
+  tls: false
   ws-opts:
     path: /
     headers:
-      Host: xx.jimobenpao.com
+      Host: 217.142.185.237
 - name: 🇸🇬DP vless-SG-16269963
   interface-name: eth1
   type: vless
@@ -154,17 +169,16 @@ proxies:
 - name: 🇸🇬DP vless-SG-16269946
   interface-name: eth1
   type: vless
-  server: 162.159.153.209
+  server: 213.35.126.38
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
   udp: true
   network: ws
-  tls: true
-  sni: xx.jimobenpao.com
+  tls: false
   ws-opts:
     path: /
     headers:
-      Host: xx.jimobenpao.com
+      Host: 213.35.126.38
 - name: 🇸🇬DP ss-SG-16260010
   interface-name: phy0-sta0
   type: ss
@@ -173,15 +187,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 158.173.142.9
   port: 19999
-- name: 🇸🇬DP trojan-SG-16219840
-  interface-name: phy0-sta0
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  sni: jiangjc.pages.dev
-- name: 🇸🇬DP ss-SG-16159819
+- name: 🏳DP ss-
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -189,7 +195,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.106.74
   port: 19999
-- name: 🏳DP ss-
+- name: 🇸🇬DP ss-SG-16159641
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -197,7 +203,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 149.88.107.74
   port: 19999
-- name: 🏳DP ss-
+- name: 🇸🇬DP ss-SG-16158716
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -213,33 +219,6 @@ proxies:
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
   sni: jiangjc.pages.dev
-- name: 🏳DP vless-
-  interface-name: eth1
-  type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  udp: true
-  network: ws
-  tls: false
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🇸🇬DP vless-SG-4567
-  interface-name: eth1
-  type: vless
-  server: 104.21.70.21
-  port: 8080
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  udp: true
-  network: ws
-  tls: false
-  sni: xstack.mahanfixe.workers.dev
-  ws-opts:
-    path: /xiron
-    headers:
-      Host: xstack.mahanfixe.workers.dev
 - name: 🇸🇬DP vless-SG-3715
   interface-name: eth1
   type: vless
@@ -282,6 +261,27 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🇸🇬DP vless-SG-2742
+  interface-name: eth1
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  network: ws
+  tls: false
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🇸🇬DP trojan-SG-2137
+  interface-name: phy0-sta0
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  sni: jiangjc.pages.dev
 - name: 🇲🇾DP ss-MY-16257363
   interface-name: phy0-sta0
   type: ss
