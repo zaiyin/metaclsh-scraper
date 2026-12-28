@@ -1,15 +1,4 @@
 proxies:
-- name: 🇮🇩DP vmess-ID-16270711
-  interface-name: eth1
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  udp: true
-  network: tcp
 - name: 🇮🇩DP vless-ID-16269998
   interface-name: eth1
   type: vless
@@ -37,7 +26,7 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇸🇬DP vless-SG-16271368
+- name: 🏳DP vless-
   interface-name: eth1
   type: vless
   server: specialforces.asia
@@ -47,17 +36,6 @@ proxies:
   network: tcp
   tls: true
   sni: m.zoom.us
-- name: 🇸🇬DP vmess-SG-16270540
-  interface-name: eth1
-  type: vmess
-  server: 91.124.168.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  udp: true
-  network: tcp
 - name: 🇸🇬DP ss-SG-16270303
   interface-name: phy0-sta0
   type: ss
@@ -66,6 +44,20 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   server: 91.124.168.9
   port: 19999
+- name: 🇸🇬DP vless-SG-16269982
+  interface-name: eth1
+  type: vless
+  server: 172.66.214.132
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  sni: xx.jimobenpao.com
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇸🇬DP vless-SG-16269978
   interface-name: eth1
   type: vless
@@ -93,20 +85,6 @@ proxies:
     path: /
     headers:
       Host: 217.142.185.237
-- name: 🇸🇬DP vless-SG-16269963
-  interface-name: eth1
-  type: vless
-  server: www.garmin.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  network: ws
-  tls: true
-  sni: xx.jimobenpao.com
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 - name: 🇸🇬DP vless-SG-16269946
   interface-name: eth1
   type: vless
@@ -120,7 +98,7 @@ proxies:
     path: /
     headers:
       Host: 213.35.126.38
-- name: 🇸🇬DP ss-SG-16260010
+- name: 🏳DP ss-
   interface-name: phy0-sta0
   type: ss
   udp: true
