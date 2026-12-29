@@ -26,7 +26,7 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🏳DP vless-
+- name: 🇸🇬DP vless-SG-16271368
   interface-name: eth1
   type: vless
   server: specialforces.asia
@@ -98,7 +98,7 @@ proxies:
     path: /
     headers:
       Host: 213.35.126.38
-- name: 🏳DP ss-
+- name: 🇸🇬DP ss-SG-16260010
   interface-name: phy0-sta0
   type: ss
   udp: true
@@ -206,7 +206,7 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇲🇾DP ss-MY-16257363
+- name: 🏳DP ss-
   interface-name: phy0-sta0
   type: ss
   udp: true
