@@ -112,6 +112,28 @@ proxies:
   tls: true
   udp: true
   network: tcp
+- name: 🇸🇬DP vmess-SG-16256962
+  interface-name: eth1
+  type: vmess
+  server: 178.83.114.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+- name: 🇸🇬DP vmess-SG-16256958
+  interface-name: eth1
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
 - name: 🇸🇬DP vless-SG-16256163
   interface-name: eth1
   type: vless
@@ -243,20 +265,6 @@ proxies:
     headers:
       Host: s2.subs.ccwu.cc
 - name: 🇸🇬DP vless-SG-2090
-  interface-name: eth1
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  udp: true
-  network: ws
-  tls: false
-  sni: ip.sb
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇸🇬DP vless-SG-2062
   interface-name: eth1
   type: vless
   server: 104.26.13.31
