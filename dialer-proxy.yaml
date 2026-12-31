@@ -66,19 +66,6 @@ proxies:
     path: /
     headers:
       Host: 138.2.102.168
-- name: 🇸🇬DP vless-SG-16269946
-  interface-name: eth1
-  type: vless
-  server: 213.35.126.38
-  port: 443
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
-  udp: true
-  network: ws
-  tls: false
-  ws-opts:
-    path: /
-    headers:
-      Host: 213.35.126.38
 - name: 🇸🇬DP ss-SG-16260010
   interface-name: phy0-sta0
   type: ss
