@@ -1,4 +1,20 @@
 proxies:
+- name: 🇸🇬DP vmess-SG-16277529
+  interface-name: eth1
+  type: vmess
+  server: sg2.spread-dev.com
+  port: 8443
+  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    path: /a596c1dbbd730/
+    headers:
+      Host: sg2.spread-dev.com
+  servername: sg2.spread-dev.com
 - name: 🇸🇬DP vless-SG-16274945
   interface-name: eth1
   type: vless
@@ -40,19 +56,6 @@ proxies:
     path: /
     headers:
       Host: 129.150.32.12
-- name: 🇸🇬DP vless-SG-16269965
-  interface-name: eth1
-  type: vless
-  server: 217.142.185.237
-  port: 2053
-  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
-  udp: true
-  network: ws
-  tls: false
-  ws-opts:
-    path: /
-    headers:
-      Host: 217.142.185.237
 - name: 🇸🇬DP vless-SG-16269963
   interface-name: eth1
   type: vless
@@ -107,16 +110,6 @@ proxies:
   tls: true
   udp: true
   network: tcp
-- name: 🇸🇬DP vless-SG-16256163
-  interface-name: eth1
-  type: vless
-  server: 163.128.99.186
-  port: 443
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-  udp: true
-  network: tcp
-  tls: false
-  sni: www.apple.com
 - name: 🇸🇬DP vless-SG-16256155
   interface-name: eth1
   type: vless
@@ -232,20 +225,6 @@ proxies:
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   udp: true
   sni: jiangjc.pages.dev
-- name: 🇸🇬DP vless-SG-2062
-  interface-name: eth1
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  udp: true
-  network: ws
-  tls: false
-  sni: ip.sb
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
 - name: 🇲🇾DP ss-MY-16257363
   interface-name: phy0-sta0
   type: ss
